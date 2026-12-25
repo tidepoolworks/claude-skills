@@ -1,0 +1,11 @@
+{
+  "name": "send-to-ipad",
+  "version": "0.1.0",
+  "description": "Get layered art files (PSD, TIFF, PNG) from a Mac to an iPad without iOS flattening them into Photos, and fix PSDs that Fresco rejects",
+  "author": {
+    "name": "tidepoolworks"
+  },
+  "homepage": "https://github.com/tidepoolworks/claude-skills",
+  "license": "MIT",
+  "keywords": ["ipad", "airdrop", "psd", "fresco", "procreate", "macos"]
+}

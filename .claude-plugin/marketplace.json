@@ -1,0 +1,16 @@
+{
+  "name": "tidepoolworks",
+  "owner": {
+    "name": "tidepoolworks"
+  },
+  "metadata": {
+    "description": "Small, specific Claude Code skills for creative workflows"
+  },
+  "plugins": [
+    {
+      "name": "send-to-ipad",
+      "source": "./plugins/send-to-ipad",
+      "description": "Get layered art files (PSD, TIFF, PNG) from a Mac to an iPad without iOS flattening them into Photos"
+    }
+  ]
+}
